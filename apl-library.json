@@ -1,0 +1,20 @@
+{
+  "name": "pytest_redis",
+  "package": "pytest-redis",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_redis للغة APL",
+  "description": "مكتبة pytest_redis للغة APL. كلمات عربية للغة APL تلف حزمة pytest_redis.",
+  "entry": "pytest_redis_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-redis"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_redis"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_redis"
+}

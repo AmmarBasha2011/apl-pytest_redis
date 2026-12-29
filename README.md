@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة pytest_redis للغة APL
 
 مكتبة pytest_redis للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_redis`.
